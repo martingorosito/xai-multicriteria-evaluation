@@ -1,0 +1,12 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.2,<1.6
+statsmodels>=0.14
+catboost>=1.2
+shap>=0.44
+lime>=0.2.0.1
+tmu
+matplotlib>=3.7
+pyyaml
+jupyter

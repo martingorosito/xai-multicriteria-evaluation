@@ -1,0 +1,20 @@
+# Hyperparameter grids searched with stratified 5-fold cross-validation (notebook 2).
+# Every combination of the listed values is evaluated; combinations are ranked by the mean
+# validation AUC.
+
+CatBoostClassifier:
+  objective: [CrossEntropy]
+  eval_metric: [AUC]
+  max_depth: [6, 7]
+  n_estimators: [1000, 1500, 2000, 2500]
+  learning_rate: [0.01]
+
+TMClassifier:
+  number_of_clauses: [20, 50, 100]
+  T: [5, 10, 20, 40]
+  s: [2, 3, 4, 6]
+  boost_true_positive_feedback: [0, 1, 2]
+  confidence_driven_updating: [true]
+  weighted_clauses: [false]
+  clause_drop_p: [0.0, 0.1, 0.2]
+  literal_drop_p: [0.005, 0.01]

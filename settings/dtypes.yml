@@ -1,0 +1,16 @@
+# Variable types of the 43 features in the toy dataset.
+# Logistic Regression / CatBoost: numerical and ordinal features are scaled to [0, 1], binary
+# features are used as they are and categorical features are one-hot encoded.
+# Tsetlin Machine: numerical features are binned into quartiles and one-hot encoded, ordinal and
+# categorical features are one-hot encoded and binary features are used as they are.
+
+Numerical: [NumVar_1, NumVar_2, NumVar_3, NumVar_4, NumVar_5, NumVar_6, NumVar_7]
+
+Boolean: [BinVar_1, BinVar_2, BinVar_3, BinVar_4, BinVar_5, BinVar_6, BinVar_7, BinVar_8,
+          BinVar_9, BinVar_10, BinVar_11]
+
+Ordinal: [OrdVar_1, OrdVar_2, OrdVar_3, OrdVar_4, OrdVar_5, OrdVar_6, OrdVar_7, OrdVar_8,
+          OrdVar_9, OrdVar_10, OrdVar_11, OrdVar_12, OrdVar_13, OrdVar_14, OrdVar_15, OrdVar_16,
+          OrdVar_17, OrdVar_18, OrdVar_19, OrdVar_20, OrdVar_21, OrdVar_22, OrdVar_23, OrdVar_24]
+
+Categorical: [CatVar_1]

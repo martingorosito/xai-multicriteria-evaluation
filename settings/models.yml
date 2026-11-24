@@ -1,0 +1,28 @@
+# Model settings used by every evaluation notebook (the same values for the three binary datasets).
+#
+# Logistic Regression is fitted with statsmodels (Logit with an intercept) and has no
+# hyperparameters; its global feature importance is the absolute value of the coefficients.
+# SHAP and LIME explain the CatBoost classifier.
+
+CatBoostClassifier:
+  objective: CrossEntropy
+  eval_metric: AUC
+  n_estimators: 200
+  learning_rate: 0.1
+  max_depth: 3
+  verbose: false
+
+TMClassifier:
+  number_of_clauses: 250
+  T: 35
+  s: 3
+  boost_true_positive_feedback: 50
+  weighted_clauses: false
+  confidence_driven_updating: true
+  clause_drop_p: 0.01
+
+# Number of training epochs of the Tsetlin Machine
+tm_epochs: 5
+
+# Train/test split used in every repetition of the evaluation
+test_size: 0.2
