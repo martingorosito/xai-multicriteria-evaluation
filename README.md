@@ -1,10 +1,11 @@
 # Multi-criteria evaluation of explainable AI in health research
 
-Code accompanying the manuscript:
+Code accompanying the paper:
 
 > Gorosito, M. A., Yazidi, A., Berg, B., Øiestad, B. E., Sivertsen, B., Richardsen, K. R., Grotle, M.,
 > & Haugerud, H. Multi-Criteria Evaluation of Explainable AI in Health Research: Application to Pain
-> and Psychological Distress in Young Adults. *Manuscript under review.*
+> and Psychological Distress in Young Adults. *BMC Medical Informatics and Decision Making*
+> (accepted for publication).
 
 ## About the paper
 
@@ -109,5 +110,5 @@ MIT (see `LICENSE`).
 
 ## Citation
 
-If you use this code, please cite the paper above (manuscript under review; the reference will be
+If you use this code, please cite the paper above (accepted for publication; the reference will be
 updated on publication).
