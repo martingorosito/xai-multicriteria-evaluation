@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Multi-Criteria Evaluation of Explainable AI in Health Research: Application to Pain and Psychological Distress in Young Adults"
+type: software
+authors:
+  - family-names: "Gorosito"
+    given-names: "Martin A."
+    orcid: "https://orcid.org/0009-0000-1613-7253"
+repository-code: "https://github.com/martingorosito/xai-multicriteria-evaluation"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Multi-Criteria Evaluation of Explainable AI in Health Research: Application to Pain and Psychological Distress in Young Adults"
+  authors:
+    - family-names: "Gorosito"
+      given-names: "Martin A."
+      orcid: "https://orcid.org/0009-0000-1613-7253"
+    - family-names: "Yazidi"
+      given-names: "Anis"
+    - family-names: "Berg"
+      given-names: "Bjørnar"
+    - family-names: "Øiestad"
+      given-names: "Britt Elin"
+    - family-names: "Sivertsen"
+      given-names: "Børge"
+    - family-names: "Richardsen"
+      given-names: "Kåre Rønn"
+    - family-names: "Grotle"
+      given-names: "Margreth"
+    - family-names: "Haugerud"
+      given-names: "Hårek"
+  journal: "BMC Medical Informatics and Decision Making"
+  notes: "Accepted for publication; volume, pages and DOI to be added on publication."
