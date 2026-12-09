@@ -1,6 +1,6 @@
 # Multi-criteria evaluation of explainable AI in health research
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020327.svg)](https://doi.org/10.5281/zenodo.25020327)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020327.svg)](https://doi.org/10.5281/zenodo.25020327) [![tests](https://github.com/martingorosito/xai-multicriteria-evaluation/actions/workflows/tests.yml/badge.svg)](https://github.com/martingorosito/xai-multicriteria-evaluation/actions/workflows/tests.yml)
 
 Code accompanying the paper:
 
