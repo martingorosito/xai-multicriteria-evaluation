@@ -6,6 +6,7 @@ authors:
   - family-names: "Gorosito"
     given-names: "Martin A."
     orcid: "https://orcid.org/0009-0000-1613-7253"
+doi: "10.5281/zenodo.25020327"
 repository-code: "https://github.com/martingorosito/xai-multicriteria-evaluation"
 license: MIT
 preferred-citation:

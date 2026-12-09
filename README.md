@@ -1,5 +1,7 @@
 # Multi-criteria evaluation of explainable AI in health research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020327.svg)](https://doi.org/10.5281/zenodo.25020327)
+
 Code accompanying the paper:
 
 > Gorosito, M. A., Yazidi, A., Berg, B., Øiestad, B. E., Sivertsen, B., Richardsen, K. R., Grotle, M.,
@@ -112,3 +114,6 @@ MIT (see `LICENSE`).
 
 If you use this code, please cite the paper above (accepted for publication; the reference will be
 updated on publication).
+
+
+The code itself is archived on Zenodo: [10.5281/zenodo.25020327](https://doi.org/10.5281/zenodo.25020327) (all versions).
