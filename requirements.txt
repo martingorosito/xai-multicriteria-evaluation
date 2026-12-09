@@ -1,5 +1,5 @@
-numpy>=1.24
-pandas>=2.0
+numpy>=1.24,<2      # tmu 0.8 is not compatible with NumPy 2
+pandas>=2.0,<3      # scikit-learn <1.6 does not support the pandas 3 string dtype
 scipy>=1.10
 scikit-learn>=1.2,<1.6
 statsmodels>=0.14
